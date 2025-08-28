@@ -1,0 +1,134 @@
+:root{
+  --red:#D62828;
+  --mustard:#FCBF49;
+  --charcoal:#121212;
+  --ink:#0B0B0B;
+  --paper:#F7F3EE;
+  --white:#fff;
+}
+
+*{box-sizing:border-box}
+html,body{scroll-behavior:smooth}
+
+body.theme-bg{
+  background:var(--charcoal);
+  color:var(--white);
+  font-family:'Manrope',system-ui,Arial,Helvetica,sans-serif;
+}
+
+/* Typography */
+h1,h2,h3,.brand-mark,.section-title,.page-title{
+  font-family:'Bebas Neue',Impact,Haettenschweiler,'Arial Narrow Bold',sans-serif;
+  letter-spacing:.06em;
+}
+.section-title{font-size:2.3rem}
+.page-title{font-size:3rem}
+
+/* NAV */
+.nav-bar{background:var(--red)}
+.nav-bar .navbar-brand{
+  color:var(--white);
+  font-size:1.75rem;
+}
+.brand-dot{color:var(--mustard)}
+.main-links .nav-link{
+  color:#111;
+  font-weight:800;
+  letter-spacing:.04em;
+  padding:.8rem 1rem;
+  background:var(--mustard);
+  margin:.15rem .35rem;
+  border-radius:.25rem;
+}
+.main-links .nav-link:hover,
+.main-links .nav-link.active{
+  color:#000;
+  filter:brightness(1.05);
+  transform:translateY(-1px);
+}
+
+/* HERO */
+.hero-wrap{
+  position:relative;min-height:78vh;display:flex;align-items:center;justify-content:center;overflow:hidden;
+  border-bottom:8px solid var(--red);
+}
+.hero-bg{position:absolute;inset:0;background-size:cover;background-position:center;transform:scale(1.06)}
+.overlay-dark{position:absolute;inset:0;background:linear-gradient(0deg,rgba(0,0,0,.75),rgba(0,0,0,.5))}
+.hero-inner{position:relative;padding:5rem 1rem}
+.hero-title{text-shadow:0 3px 0 rgba(0,0,0,.3)}
+.btn{font-weight:800;letter-spacing:.05em;border-radius:.25rem;padding:.9rem 1.2rem}
+.btn-ink{background:#ff7a00;color:#fff;border:0}
+.btn-ink:hover{transform:translateY(-2px) scale(1.02);box-shadow:0 10px 18px rgba(0,0,0,.25)}
+.btn-mustard{background:var(--mustard);color:#000;border:0}
+.btn-mustard:hover{transform:translateY(-2px) scale(1.02)}
+.link-ink{color:var(--mustard);text-decoration:none;font-weight:800}
+.link-ink:hover{text-decoration:underline}
+
+/* Badges */
+.hero-badges .badge{font-weight:800;letter-spacing:.03em}
+.badge-chilli,.badge-veggie,.badge-mint{
+  background:rgba(255,255,255,.12);color:#fff;border:1px dashed rgba(255,255,255,.4);padding:.55rem .7rem;margin:.2rem;border-radius:999px
+}
+
+/* Moving Strip */
+.street-strip{background:var(--ink);border-top:6px solid var(--red);border-bottom:6px solid var(--red);overflow:hidden}
+.strip-inner{white-space:nowrap;animation:marq 18s linear infinite;padding:.6rem 0;font-weight:800;letter-spacing:.05em}
+@keyframes marq{to{transform:translateX(-50%)}}
+
+/* Sections */
+.bg-paper{background:var(--paper);color:#111}
+.bg-brick{background:var(--red)}
+.torn-top,.torn-bottom{position:relative}
+.torn-top:before,.torn-bottom:after{
+  content:"";position:absolute;left:0;right:0;height:16px;background:repeating-linear-gradient(-45deg,rgba(0,0,0,.2) 0 6px,transparent 6px 12px)
+}
+.torn-top:before{top:-1px;opacity:.25}
+.torn-bottom:after{bottom:-1px;opacity:.25}
+.section-head .section-sub{opacity:.85}
+
+/* Cards */
+.street-card,.menu-card,.service-tile,.booking-card,.cta-tile{
+  border:0;border-radius:.75rem;background:#1a1a1a;color:#fff;box-shadow:0 8px 20px rgba(0,0,0,.25)
+}
+.card .card-title{font-family:'Bebas Neue';letter-spacing:.04em}
+.card .price{font-weight:800;color:var(--mustard)}
+.card-img-top{aspect-ratio:16/11;object-fit:cover}
+.tilt{transition:transform .25s ease}
+.tilt:hover{transform:rotate(-1deg) scale(1.02)}
+
+/* Inner hero for inner pages */
+.inner-hero{padding:4.5rem 0;background:linear-gradient(0deg,rgba(0,0,0,.35),rgba(0,0,0,.35)),url('images/paint.jpg') center/cover no-repeat;border-bottom:8px solid var(--red)}
+.page-sub{opacity:.9}
+
+/* Category chips */
+.btn-chip{background:var(--mustard);color:#000;border:0;font-weight:900}
+.btn-chip:hover{transform:translateY(-2px)}
+
+/* Services */
+.service-tile{text-align:center;padding:2rem 1.5rem}
+.service-tile i{font-size:2.2rem;color:var(--mustard);margin-bottom:.6rem;display:inline-block}
+
+/* Forms */
+.form-ink{background:#0f0f0f;border:1px solid #222;color:#fff}
+.form-ink:focus{border-color:var(--mustard);box-shadow:0 0 0 .2rem rgba(252,191,73,.15)}
+.booking-card{background:#141414}
+
+/* Ratings */
+.rating i{font-size:1.4rem;color:#555;cursor:pointer;margin-right:.3rem}
+.rating i.active{color:#ffcc00;text-shadow:0 0 8px rgba(255,204,0,.35)}
+
+/* Reveal on scroll */
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .7s ease, transform .7s ease}
+.reveal.visible{opacity:1;transform:none}
+
+/* Simple animations for hero text/buttons */
+@keyframes rise{from{transform:translateY(16px);opacity:0}to{transform:none;opacity:1}}
+@keyframes pop{from{transform:scale(.96);opacity:0}to{transform:scale(1);opacity:1}}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+.animate-rise{animation:rise .7s ease .2s both}
+.animate-fade{animation:fade .8s ease .4s both}
+.animate-fade-slow{animation:fade 1.2s ease .6s both}
+.animate-pop{animation:pop .6s ease .45s both}
+
+/* Footer */
+footer{border-top:6px solid var(--red)}

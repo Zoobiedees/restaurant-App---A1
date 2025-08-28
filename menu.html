@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Menu — Street Bites Café</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Manrope:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="theme-bg">
+
+  <nav class="navbar navbar-expand-lg sticky-top navbar-dark nav-bar">
+    <div class="container">
+      <a class="navbar-brand brand-mark" href="index.html">STREET BITES <span class="brand-dot">•</span> CAFÉ</a>
+      <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"><span class="navbar-toggler-icon"></span></button>
+      <div id="mainNav" class="collapse navbar-collapse">
+        <ul class="navbar-nav ms-auto main-links">
+          <li class="nav-item"><a class="nav-link" href="index.html">HOME</a></li>
+          <li class="nav-item"><a class="nav-link active" href="menu.html">MENU</a></li>
+          <li class="nav-item"><a class="nav-link" href="services.html">SERVICES</a></li>
+          <li class="nav-item"><a class="nav-link" href="reservation.html">RESERVATIONS</a></li>
+          <li class="nav-item"><a class="nav-link" href="feedback.html">FEEDBACK</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero strip -->
+  <header class="inner-hero">
+    <div class="container text-center">
+      <h1 class="page-title">OUR MENU</h1>
+      <p class="page-sub">Street classics, made fresh. Tap a category to jump.</p>
+      <div class="btn-group flex-wrap gap-2 mt-3">
+        <a href="#starters" class="btn btn-chip">STARTERS</a>
+        <a href="#mains" class="btn btn-chip">MAIN COURSE</a>
+        <a href="#desserts" class="btn btn-chip">DESSERTS</a>
+        <a href="#drinks" class="btn btn-chip">BEVERAGES</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="py-5">
+    <div class="container">
+
+      <!-- STARTERS -->
+      <section id="starters" class="menu-section">
+        <div class="section-head text-center">
+          <h2 class="section-title">STARTERS</h2>
+          <p class="section-sub">Crisp, crunchy, snacky goodness.</p>
+        </div>
+        <div class="row g-4">
+          <!-- 8 starters -->
+          <div class="col-md-6 col-lg-3">
+            <div class="card menu-card reveal">
+              <img src="https://ichef.bbci.co.uk/food/ic/food_16x9_1600/recipes/garlic_bread_bombay_76544_16x9.jpg" class="card-img-top" alt="Tandoori Momos">
+              <div class="card-body">
+                <h5 class="card-title">Bombay sandwich</h5>
+                <p class="card-text"> flavour-packed garlic bread Bombay sandwiches.</p>
+                <div class="price">₹189</div>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-3">
+            <div class="card menu-card reveal">
+              <img src="https://spicecravings.com/wp-content/uploads/2020/10/Paneer-Tikka-Featured-1.jpg" class="card-img-top" alt="Paneer Tikka">
+              <div class="card-body"><h5 class="card-title">Paneer Tikka</h5><p class="card-text">Charred cottage cheese, mint chutney.</p><div class="price">₹229</div></div>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-3"><div class="card menu-card reveal"><img src="https://themadrasdiaries.nl/wp-content/uploads/2025/03/A-Guide-to-Indian-Street-Food-Must-Try-North.webp" class="card-img-top" alt="Puri Puchka"><div class="card-body"><h5 class="card-title">Puri Puchka</h5><p class="card-text">Mouthwatering mix of pani puri and kolkata puchka.</p><div class="price">₹159</div></div></div></div>
+          <div class="col-md-6 col-lg-3"><div class="card menu-card reveal"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZfnQjh1wy2j6UHuo-BUbG4TwLkfj-doJZvA&s" class="card-img-top" alt="Chicken Malai Tikka"><div class="card-body"><h5 class="card-title">Chicken Malai Tikka</h5><p class="card-text">Creamy, tender, pepper-kissed malai chicken.</p><div class="price">₹269</div></div></div></div>
+          <div class="col-md-6 col-lg-3"><div class="card menu-card reveal"><img src="https://www.cookwithmanali.com/wp-content/uploads/2019/09/Samosa-Chaat-500x500.jpg" class="card-img-top" alt="Samosa Chaat"><div class="card-body"><h5 class="card-title">Samosa Chaat</h5><p class="card-text">Smashed samosa, curd, sev, magic.</p><div class="price">₹149</div></div></div></div>
+          <div class="col-md-6 col-lg-3"><div class="card menu-card reveal"><img src="https://ministryofcurry.com/wp-content/uploads/2022/07/Papdi-Chat_-3.jpg" class="card-img-top" alt="Papdi Chaat"><div class="card-body"><h5 class="card-title">Papdi Chaat</h5><p class="card-text">Classic crispy papdi, zingy chutneys.</p><div class="price">₹139</div></div></div></div>
+          <div class="col-md-6 col-lg-3"><div class="card menu-card reveal"><img src="https://www.ohmyveg.co.uk/wp-content/uploads/2025/02/Paneer-Momos-1.jpg" class="card-img-top" alt="Momos"><div class="card-body"><h5 class="card-title">Momos</h5><p class="card-text">Steamy momos served with chutney.</p><div class="price">₹119</div></div></div></div>
+          <div class="col-md-6 col-lg-3"><div class="card menu-card reveal"><img src="https://i0.wp.com/www.kitchen-concoctions.com/wp-content/uploads/2019/07/Bombay-Sloppy-Joes-Kheema-Pav-2.1.jpg?fit=680%2C1027&ssl=1" class="card-img-top" alt="Keema Pav Sliders"><div class="card-body"><h5 class="card-title">Keema Pav Sliders</h5><p class="card-text">Minced spicy meat in buttery pav.</p><div class="price">₹199</div></div></div></div>
+        </div>
+      </section>
+
+      <!-- MAINS -->
+      <section id="mains" class="menu-section">
+        <div class="section-head text-center">
+          <h2 class="section-title">MAIN COURSE</h2>
+          <p class="section-sub">Bigger plates, bigger smiles.</p>
+        </div>
+        <div class="row g-4">
+          <!-- 8 mains -->
+          <div class="col-md-6 col-lg-3"><div class="card menu-card reveal"><img src="https://images.archanaskitchen.com/images/recipes/indian/main-course/indian-non-veg-recipes/chicken-recipes/Butter_chicken_recipe_31901aeb56.jpg" class="card-img-top" alt="Butter Chicken"><div class="card-body"><h5 class="card-title">Butter Chicken</h5><p class="card-text">Silky tomato gravy, tandoori chicken.</p><div class="price">₹329</div></div></div></div>
+          <div class="col-md-6 col-lg-3"><div class="card menu-card reveal"><img src="https://www.indianhealthyrecipes.com/wp-content/uploads/2022/01/paneer-lababdar.jpg" class="card-img-top" alt="Paneer Lababdar"><div class="card-body"><h5 class="card-title">Paneer Lababdar</h5><p class="card-text">Rich, nutty, utterly comforting.</p><div class="price">₹299</div></div></div></div>
+          <div class="col-md-6 col-lg-3"><div class="card menu-card reveal"><img src="https://www.licious.in/blog/wp-content/uploads/2022/06/chicken-hyderabadi-biryani-01.jpg" class="card-img-top" alt="Chicken Biryani"><div class="card-body"><h5 class="card-title">Chicken Biryani</h5><p class="card-text">Dum-cooked, fragrant, raita on side.</p><div class="price">₹339</div></div></div></div>
+          <div class="col-md-6 col-lg-3"><div class="card menu-card reveal"><img src="https://www.sharmispassions.com/wp-content/uploads/2012/05/dal-makhani7.jpg" class="card-img-top" alt="Dal Makhani"><div class="card-body"><h5 class="card-title">Dal Makhani</h5><p class="card-text">Slow-cooked black lentils, butter love.</p><div class="price">₹259</div></div></div></div>
+          <div class="col-md-6 col-lg-3"><div class="card menu-card reveal"><img src="https://foodtrails25.com/wp-content/uploads/2019/09/How-to-make-Thukpa-Noodle-Soup.jpg" class="card-img-top" alt="Thukpa"><div class="card-body"><h5 class="card-title">Thukpa</h5><p class="card-text">Hearty Tibetan noodle soup, flavors vary..</p><div class="price">₹199</div></div></div></div>
+          <div class="col-md-6 col-lg-3"><div class="card menu-card reveal"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQACh1yWbIwNiWJOZ-8lkt9oGkf5cdMK4DV8Q&s" class="card-img-top" alt="Masala Dosa"><div class="card-body"><h5 class="card-title">Masala Dosa</h5><p class="card-text">Crispy Masala dosa served with aloo filling and sambar</p><div class="price">₹159</div></div></div></div>
+          <div class="col-md-6 col-lg-3"><div class="card menu-card reveal"><img src="https://www.chefadora.com/_next/image?url=https%3A%2F%2Fchefadora.b-cdn.net%2Fmedium_23ff54faa8628ac0b378003d51b400e4_511694cd35.jpg&w=3840&q=75" class="card-img-top" alt="Chole Bhature"><div class="card-body"><h5 class="card-title">Chole Bhature</h5><p class="card-text">Puffy bhature with spiced chole.</p><div class="price">₹189</div></div></div></div>
+          <div class="col-md-6 col-lg-3"><div class="card menu-card reveal"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQgheAgD30OZVR41BOWcou1uvAohzHAtEeYkA&s" class="card-img-top" alt="Keema Pav"><div class="card-body"><h5 class="card-title">Idyappam & Stew</h5><p class="card-text">steamed rice noodles with creamy vegetable stew.</p><div class="price">₹239</div></div></div></div>
+        </div>
+      </section>
+
+      <!-- DESSERTS -->
+      <section id="desserts" class="menu-section">
+        <div class="section-head text-center">
+          <h2 class="section-title">DESSERTS</h2>
+          <p class="section-sub">Sweet endings, big grins.</p>
+        </div>
+        <div class="row g-4">
+          <!-- 4 desserts -->
+          <div class="col-md-6 col-lg-3"><div class="card menu-card reveal"><img src="https://i0.wp.com/www.chitrasfoodbook.com/wp-content/uploads/2016/10/gulab-jamun-using-mix.jpg?w=1200&ssl=1" class="card-img-top" alt="Gulab Jamun"><div class="card-body"><h5 class="card-title">Gulab Jamun</h5><p class="card-text">Warm syrup, soft melt.</p><div class="price">₹119</div></div></div></div>
+          <div class="col-md-6 col-lg-3"><div class="card menu-card reveal"><img src="https://content.jdmagicbox.com/comp/gurgaon/u4/011pxx11.xx11.131012180942.q7u4/catalogue/sweety-lovely-chuski-sadar-bazar-gurgaon-gola-outlets-2uxy5ov.jpg" class="card-img-top" alt="Rabri Falooda"><div class="card-body"><h5 class="card-title">Barf Chuski</h5><p class="card-text">Shaved ice dessert with flavored syrups.</p><div class="price">₹65</div></div></div></div>
+          <div class="col-md-6 col-lg-3"><div class="card menu-card reveal"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTArj4zIcL1NqtYGj5EkdaQC3nrISrbuMFqw&s" class="card-img-top" alt="Chocolate Cake"><div class="card-body"><h5 class="card-title">Chocolate Cake</h5><p class="card-text">Decadent, rich, moist, delightful & chocolatey.</p><div class="price">₹199</div></div></div></div>
+          <div class="col-md-6 col-lg-3"><div class="card menu-card reveal"><img src="https://naturalicecreams.in/wp-content/uploads/2024/10/Matka-Kulfi.png" class="card-img-top" alt="Matka Kulfi"><div class="card-body"><h5 class="card-title">Matka Kulfi</h5><p class="card-text">Earthen pot, desi vibe.</p><div class="price">₹139</div></div></div></div>
+        </div>
+      </section>
+
+      <!-- DRINKS -->
+      <section id="drinks" class="menu-section">
+        <div class="section-head text-center">
+          <h2 class="section-title">BEVERAGES</h2>
+          <p class="section-sub">Chill sips, hot gossip.</p>
+        </div>
+        <div class="row g-4">
+          <!-- 6 drinks -->
+          <div class="col-md-6 col-lg-3"><div class="card menu-card reveal"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNxF6tvKlJCFR4gAuhac7s45byG3BoKtjlXA&s" class="card-img-top" alt="Masala Chai"><div class="card-body"><h5 class="card-title">Masala Chai</h5><p class="card-text">Kadak, cardamom, ginger.</p><div class="price">₹49</div></div></div></div>
+          <div class="col-md-6 col-lg-3"><div class="card menu-card reveal"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTxzrpbr-bCBKDSju2xqFBqyTOZV4yHawwwOQ&s" class="card-img-top" alt="Masala banta"><div class="card-body"><h5 class="card-title">Banta</h5><p class="card-text">spiced, fizzy lemon refreshment.</p><div class="price">₹47</div></div></div></div>
+          <div class="col-md-6 col-lg-3"><div class="card menu-card reveal"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSa91o77ve1fquF6vs-7u3BOa0i7pR9QV3InQ&s" class="card-img-top" alt="Mint Lemon Cooler"><div class="card-body"><h5 class="card-title">Mint Lemon Cooler</h5><p class="card-text">Fresh mint, lime, fizz.</p><div class="price">₹99</div></div></div></div>
+          <div class="col-md-6 col-lg-3"><div class="card menu-card reveal"><img src="https://www.blendwithspices.com/wp-content/uploads/2014/03/kesar-sweet-lassi.jpg" class="card-img-top" alt="Sweet Lassi"><div class="card-body"><h5 class="card-title">Sweet Lassi</h5><p class="card-text">Thick, creamy, classic.</p><div class="price">₹89</div></div></div></div>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <footer class="py-4 bg-dark text-white">
+    <div class="container d-flex flex-column flex-md-row align-items-center justify-content-between gap-3">
+      <div>© 2025 STREET BITES CAFÉ</div>
+      <div class="small opacity-75">Menu changes daily • Ask staff for allergens</div>
+      <div class="d-flex gap-3">
+        <a class="text-white-50" href="#"><i class="bi bi-instagram"></i></a>
+        <a class="text-white-50" href="#"><i class="bi bi-facebook"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
